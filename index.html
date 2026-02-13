@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ======== SEO Meta Tags ======== -->
+  <title>Md Aamir — Portfolio</title>
+  <meta name="description" content="Portfolio of Md Aamir, an EE-VLSI student at NIT Patna skilled in Python, Unity, Flutter, and React." />
+  <meta name="keywords" content="Md Aamir, Portfolio, NIT Patna, Python, Unity, Flutter, React, VLSI" />
+  <meta name="author" content="Md Aamir" />
+
+  <!-- ======== Google Fonts — Inter (modern, clean) ======== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- ======== Stylesheet ======== -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ============================================================
+       NAVIGATION BAR
+       Sticky top navbar with smooth-scroll anchor links
+       ============================================================ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Aamir<span class="logo-bracket"> /&gt;</span>
+      </a>
+
+      <!-- Desktop nav links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Mobile hamburger toggle -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+       Full-viewport intro with animated heading and CTA buttons
+       ============================================================ -->
+  <section id="hero" class="hero">
+    <!-- Floating animated background orbs -->
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+
+    <div class="hero-content">
+      <p class="hero-greeting animate-fade-up">Hello, I'm</p>
+      <h1 class="hero-name animate-fade-up delay-1">Md Aamir</h1>
+      <p class="hero-tagline animate-fade-up delay-2">
+        EE-VLSI Student &bull; Developer &bull; Creator
+      </p>
+
+      <!-- Call-to-action buttons -->
+      <div class="hero-cta animate-fade-up delay-3">
+        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        <a href="#about" class="btn btn-outline">Know More</a>
+      </div>
+    </div>
+
+    <!-- Scroll-down indicator -->
+    <div class="scroll-indicator animate-fade-up delay-4">
+      <span class="scroll-text">Scroll</span>
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT ME SECTION
+       Brief introduction with college and academic details
+       ============================================================ -->
+  <section id="about" class="about section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="section-line"></div>
+
+      <div class="about-grid">
+        <!-- Profile avatar placeholder (initials) -->
+        <div class="about-avatar">
+          <div class="avatar-circle">
+            <span>MA</span>
+          </div>
+        </div>
+
+        <!-- About details -->
+        <div class="about-text">
+          <p class="about-intro">
+            I'm <strong>Md Aamir</strong>, a passionate developer and student at
+            <strong>National Institute of Technology, Patna (NITP)</strong>.
+            I enjoy building meaningful digital experiences — from mobile apps
+            to interactive games — while exploring the intersection of
+            electronics and software.
+          </p>
+
+          <!-- Academic info cards -->
+          <div class="about-details-grid">
+            <div class="detail-card">
+              <span class="detail-icon">🎓</span>
+              <div>
+                <p class="detail-label">College</p>
+                <p class="detail-value">NIT Patna</p>
+              </div>
+            </div>
+            <div class="detail-card">
+              <span class="detail-icon">📋</span>
+              <div>
+                <p class="detail-label">Roll Number</p>
+                <p class="detail-value">2512002</p>
+              </div>
+            </div>
+            <div class="detail-card">
+              <span class="detail-icon">⚡</span>
+              <div>
+                <p class="detail-label">Branch</p>
+                <p class="detail-value">EE-VLSI</p>
+              </div>
+            </div>
+            <div class="detail-card">
+              <span class="detail-icon">📧</span>
+              <div>
+                <p class="detail-label">Email</p>
+                <p class="detail-value">mdcreator.2.0@gmail.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS SECTION
+       Responsive card grid showcasing technical skills
+       ============================================================ -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <h2 class="section-title">My Skills</h2>
+      <div class="section-line"></div>
+
+      <div class="skills-grid">
+        <!-- Skill Card 1 — Python -->
+        <div class="skill-card" data-skill="python">
+          <div class="skill-icon-wrap">
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+              alt="Python"
+              class="skill-icon"
+            />
+          </div>
+          <h3 class="skill-name">Python</h3>
+          <p class="skill-desc">Scripting, automation, data analysis, and backend development.</p>
+        </div>
+
+        <!-- Skill Card 2 — Unity -->
+        <div class="skill-card" data-skill="unity">
+          <div class="skill-icon-wrap">
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg"
+              alt="Unity"
+              class="skill-icon"
+            />
+          </div>
+          <h3 class="skill-name">Unity</h3>
+          <p class="skill-desc">Game development, 2D/3D interactive experiences, and simulations.</p>
+        </div>
+
+        <!-- Skill Card 3 — Flutter -->
+        <div class="skill-card" data-skill="flutter">
+          <div class="skill-icon-wrap">
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"
+              alt="Flutter"
+              class="skill-icon"
+            />
+          </div>
+          <h3 class="skill-name">Flutter</h3>
+          <p class="skill-desc">Cross-platform mobile apps with beautiful, native-level UI.</p>
+        </div>
+
+        <!-- Skill Card 4 — React -->
+        <div class="skill-card" data-skill="react">
+          <div class="skill-icon-wrap">
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+              alt="React"
+              class="skill-icon"
+            />
+          </div>
+          <h3 class="skill-name">React</h3>
+          <p class="skill-desc">Modern web interfaces with component-driven architecture.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+       Email + social links for reaching out
+       ============================================================ -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="section-line"></div>
+
+      <p class="contact-text">
+        I'm always open to new opportunities, collaborations, or just a friendly
+        chat. Feel free to reach out!
+      </p>
+
+      <!-- Primary email CTA -->
+      <a href="mailto:mdcreator.2.0@gmail.com" class="btn btn-primary btn-lg" id="emailBtn">
+        📬&ensp;Say Hello
+      </a>
+
+      <!-- Social link cards -->
+      <div class="social-grid">
+        <a
+          href="https://github.com/mdcreator-2"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-card"
+          id="githubLink"
+        >
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+            alt="GitHub"
+            class="social-icon"
+          />
+          <span>GitHub</span>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/mdcreator/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-card"
+          id="linkedinLink"
+        >
+          <img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"
+            alt="LinkedIn"
+            class="social-icon"
+          />
+          <span>LinkedIn</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       Simple copyright footer
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">
+        Designed &amp; Developed by <strong>Md Aamir</strong>
+      </p>
+      <p class="footer-copy">&copy; 2026 — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ======== JavaScript ======== -->
+  <script src="script.js"></script>
+</body>
+</html>
